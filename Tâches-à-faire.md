@@ -1,0 +1,4 @@
+- 1 Configurer le contrôle d'accès de l'application web;
+- 2 Authentifier les utilisateurs;
+- 3 Refuser l'accès non autorisé à une URL;
+- 4 Déconnecter l'utilisateur (l'utilisateur aura besoin de se ré-authentifier);
