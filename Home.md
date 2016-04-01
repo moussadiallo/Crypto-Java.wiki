@@ -4,3 +4,6 @@ Programmation JAVA avec le framework Jguard d’un système d’authentification
 
 ## Auteurs
 Pape Modou NDIAYE - Babacar NDIAYE - Soda DIOP - Moussa DIEDHIOU - Moussa DIALLO
+
+## Superviseur
+Mr Mime
