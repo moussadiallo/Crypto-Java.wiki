@@ -10,3 +10,7 @@ Notes de Cours
 - OReilly.-.Java.Security.2nd.Edition
 - Java 2 Platform Security - 2nd Ed 2003.chm
 - Oreilly.Java.In.A.Nutshell.5th.Edition.Mar.2005
+
+## Liens
+- http://jguard.sourceforge.net/mvnsite/docbook/en_jguard_step_by_step_eclipse.pdf
+http://www.devmedia.com.br/jguard-introducao-ao-framework/30795
